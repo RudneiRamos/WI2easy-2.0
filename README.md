@@ -57,7 +57,7 @@ The code was tested on Linux (Ubuntu 24.04 and Linux Mint 22.3) with gfortran 13
 ## Reference
 
 - G. S. Rodrigues, R. O. Ramos, WI2easy: warm inflation dynamics made easy, JCAP 09 (2025) 014 (version 1.0).
-- Version 2.0: [PLACEHOLDER: reference of the version 2.0 paper].
+- Version 2.0: G. S. Rodrigues, R. O. Ramos, WI2easy 2.0: Mathematica and Fortran programs for the primordial spectrum of warm inflation, arXiv:XXXXX
 
 ## License
 
